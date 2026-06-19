@@ -1,0 +1,59 @@
+# Ambiente Python Local (Instalação Portátil)
+python-embed/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C-extensions
+*.so
+
+# Distribuições e Pacotes
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Variáveis de ambiente e segredos (APIs, credenciais)
+.env
+.env.local
+.env.*
+secrets.json
+credentials.json
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# Sistema Operacional
+Thumbs.db
+db.lock
+.DS_Store
+
+# Arquivos temporários de raspagem ou logs
+*.log
+data_raw/
+data_cleaned/
+*.csv
+*.xlsx
+*.json
+!requirements.txt
+!config.py
