@@ -3,6 +3,13 @@ import os
 # CONFIGURAÇÕES GERAIS
 BASE_URL = "http://books.toscrape.com/"
 
+# CONFIGURAÇÕES DO GOOGLE SHEETS
+GOOGLE_CREDENTIALS_FILE = os.getenv("GOOGLE_CREDENTIALS_FILE", "credentials.json")
+SPREADSHEET_ID = os.getenv("SPREADSHEET_ID", "put_your_spreadsheet_id_here")  # Substitua pelo ID real da sua planilha
+SHEET_NAME = os.getenv("SHEET_NAME", "Produtos")
+WRITE_MODE = os.getenv("WRITE_MODE", "overwrite")  # 'overwrite' ou 'append'
+
+
 # CONFIGURAÇÕES DO BROWSER
 HEADLESS = True
 BROWSER_TIMEOUT = 30000  # 30 segundos em milissegundos
